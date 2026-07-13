@@ -2,6 +2,8 @@
 
 > A fully-featured **Parking Management System** built in **Java**, demonstrating real-world applications of **8 core Data Structures & Algorithms** with a **MySQL** persistent backend and a rich **Java Swing GUI**.
 
+![Parking Simulator Dashboard](DSA~$.png)
+
 ---
 
 ## 📌 Table of Contents
